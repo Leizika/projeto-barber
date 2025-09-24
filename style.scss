@@ -1,0 +1,77 @@
+@import "partials/header";
+@import "partials/layout";
+
+:root {
+    /* Brand Colors */
+    --primary-normal: #06121e;
+    --primary-dark:   #040f1a;
+    --primary-light:  #0c2135;
+
+    --secondary-normal: #090d11;
+    --secondary-dark:   #06090c;
+    --secondary-light:  #1a1f25;
+
+    /* Neutral Colors */
+
+    --black-normal: #232224;
+    --black-dark:   #161617;
+    --black-light:  #353436;
+
+    --white-normal: #fff;
+    --white-dark:   #edeaef;
+    --white-light:  #fefbff;
+
+    /* Auxiliary Colors */
+
+    --red-normal: #D94149;
+    --red-dark:   #b42b2b;
+    --red-light:  #d34040;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: 0;
+}
+
+body {
+    font-family: "Sora", sans-serif;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+
+    background-color: var(--secondary-normal);
+}
+
+button {
+    font-family: "Sora", sans-serif;
+    cursor: pointer;
+}
+
+svg, img {
+    width: 100%;
+}
+
+a {
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.header-icons a:hover{
+   i {
+       color: var(--red-light);
+       animation: bounceY 0.8s infinite alternate ease-in-out !important;
+    } 
+}
+
+@keyframes bounceY {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(-8px) scale(1.1);
+  }
+}
+
